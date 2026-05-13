@@ -1,0 +1,25 @@
+.link {
+    color: #1b1b1b;
+    font-size: 16px;
+    background-color: hsla(var(--bulma-navbar-h), var(--bulma-navbar-s), calc(var(--bulma-navbar-item-background-l) + var(--bulma-navbar-item-background-l-delta)), var(--bulma-navbar-item-background-a));
+    cursor: pointer;
+    color: var(--bulma-navbar-item-color);
+    display: block;
+    gap: .75rem;
+    line-height: 1.5;
+    padding: .5rem .75rem;
+    position: relative;
+}
+
+a:hover{
+    color: var(--bulma-link-text-hover)
+}
+
+a {
+    color: var(--bulma-link-text);
+    cursor: pointer;
+    text-decoration: none;
+    transition-duration: var(--bulma-duration);
+    transition-property: background-color, border-color, color;
+}
+
