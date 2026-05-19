@@ -1,13 +1,16 @@
+import { Route, Routes } from 'react-router-dom';
 import './App.css'
-import Header from './component/organisme/header/Header'
+import Home from './component/templates/Home';
+import Download from './component/templates/Download';
 
 function App() {
 
   return (
-    <>
-      <Header/>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/telecharger" element={<Download />} />
+    </Routes>
 
-    </>
   )
 }
 

@@ -1,0 +1,21 @@
+.column-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.column-text h1 {
+    font-size: 52px;
+    font-weight: 800;
+    color: #1b1b1b;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.column-text p {
+    font-size: 18px;
+    color: #1b1b1b;
+    line-height: 1.7;
+    margin: 0;
+}

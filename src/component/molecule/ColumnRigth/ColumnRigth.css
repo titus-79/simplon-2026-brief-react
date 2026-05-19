@@ -1,0 +1,30 @@
+.column-right {
+    flex: 1;
+    position: relative;
+    min-height: 600px;
+    margin-left: 0px;
+    margin-top: 46px;
+    width: 320px;   
+}
+
+.column-right img:first-child {
+    position: absolute;
+    display: block;
+    width: 320px;
+    top: 60px;
+    left: 0%;
+    transform: rotate(22.5deg);
+    border-radius: 36px;
+    z-index: 1;
+}
+
+.column-right img:last-child {
+    position: absolute;
+    display:block;
+    width: 280px;
+    top: 0px;       
+    left: 76%;
+    transform: rotate(22.5deg);
+    border-radius: 28px;
+    z-index: 2;
+}

@@ -1,0 +1,8 @@
+.section-info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 80px;
+    gap: 60px;
+    background-color: #ffffff;
+}

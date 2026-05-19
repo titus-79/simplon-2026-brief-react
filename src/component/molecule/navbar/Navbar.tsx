@@ -10,6 +10,15 @@ export default function Navbar() {
         <Link name='Développeurs' link='https://signal.org/docs/'></Link>
         <Link name='Carrières' link='https://signal.org/workworkwork/'></Link>
         <Link name='Faire un don' link='https://signal.org/fr/donate/'></Link>
+        <div className="lang-selector">
+            <span>🌐</span>
+            <select defaultValue="fr">
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="de">Deutsch</option>
+            </select>
+        </div>
     </nav>
     )
 
