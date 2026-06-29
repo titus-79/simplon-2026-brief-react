@@ -10,6 +10,7 @@ import groups from './../../assets/Groups.png'
 import SectionWhy from "../organisme/SectionWhy/SectionWhy";
 import SectionInfo from "../organisme/SectionInfo/SectionInfo";
 import animation from './../../assets/animation.png'
+import NoAds from './../../assets/No-Ads.png'
 import SectionFeature from "../organisme/SectionFeature/SectionFeature";
 
 
@@ -66,6 +67,16 @@ export default function Home() {
             h3Content4='Des groupes pour se retrouver'
             pContent4='Avec les conversations de groupe, garder le contact avec votre famille, vos amis et vos collègues n’a jamais été aussi simple.'
         />
+
+                <SectionInfo
+            h1Name='Zéro publicité. Zéro cookie de suivi. Vraiment.'
+            pClass="none"
+            pText="Ici, aucune publicité, aucune affiliation marketing, zéro cookie de suivi dystopique. Respirez... Et ne pensez qu’à l’essentiel : partager de précieux moments avec ceux et celles qui comptent pour vous."
+            iClass="none"
+            iSource={NoAds}
+        />
+
+
         </>
     )
 }

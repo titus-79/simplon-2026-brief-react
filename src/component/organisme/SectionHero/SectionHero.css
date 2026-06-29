@@ -8,7 +8,7 @@ section {
         #b3c8f5 calc(100% - 75px), /* bleu jusqu'à 28px du bas */
         #ffffff calc(100% - 75px)   /* blanc à partir de là */
     );
-    min-height: 600px;
+    min-height: 900px;
     padding: 60px 80px 0 80px;
     overflow: visible;
     position: relative;

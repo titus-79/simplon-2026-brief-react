@@ -1,0 +1,35 @@
+.section-feature {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.card-row {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.card-row img {
+    width: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+.card-row > * {
+    border-radius: 25px;
+    border: 1px solid #e0e0e0;
+    padding: 1rem;
+    background-color: #fff;
+    width: 520px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-row h3 {
+    text-align: center;
+    font-size: 27px;
+    color: black;
+}

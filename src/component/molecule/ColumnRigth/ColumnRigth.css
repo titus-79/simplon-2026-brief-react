@@ -12,7 +12,7 @@
     display: block;
     width: 320px;
     top: 60px;
-    left: 0%;
+    left: -20%;
     transform: rotate(22.5deg);
     border-radius: 36px;
     z-index: 1;
@@ -23,7 +23,7 @@
     display:block;
     width: 280px;
     top: 0px;       
-    left: 76%;
+    left: 38%;
     transform: rotate(22.5deg);
     border-radius: 28px;
     z-index: 2;
